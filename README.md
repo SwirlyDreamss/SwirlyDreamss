@@ -6,6 +6,8 @@ Please read my links before interacting with me.
 
 If you see me feel free to whisper me to interact more times than not I will be standoffish. 
 
+I am mostly offtab/afk so late replies might be common 
+
 I can be selective with my C+H at times please not if you do cuddle with me and I move it's likely due to a discomfort of my own. 
 
 I enjoy cuddling with my friends and I love matching ponies. 
