@@ -1,7 +1,13 @@
 Hi, I am Swirly I go under a few other alias you may know me by them or hear people refer to me as such.  
+
 This is just a small thing for pony town.
+
 Please read my links before interacting with me. 
+
 If you see me feel free to whisper me to interact more times than not I will be standoffish. 
+
 I can be selective with my C+H at times please not if you do cuddle with me and I move it's likely due to a discomfort of my own. 
+
 I enjoy cuddling with my friends and I love matching ponies. 
+
 Ships please iwec or dniuf. 
