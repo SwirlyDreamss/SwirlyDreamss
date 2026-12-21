@@ -1,6 +1,8 @@
 Hi, I am Swirly I go under a few other alias you may know me by them or hear people refer to me as such.  
 
-This is just a small thing for pony town.
+I am a little fawn who can not escape the judgement of my flaws. 
+
+The things below are for Ponytown
 
 Please read my links before interacting with me. 
 
